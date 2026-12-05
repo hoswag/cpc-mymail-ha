@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Connectez-vous avec le compte Postes Canada que vous avez inscrit à MonCourrier.",
+        "data": {
+          "username": "Courriel",
+          "password": "Mot de passe"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Réauthentifier l'intégration",
+        "description": "Entrez le mot de passe de {username}.",
+        "data": {
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Échec de la connexion",
+      "invalid_auth": "Authentification invalide"
+    },
+    "abort": {
+      "already_configured": "Le compte est déjà configuré",
+      "reauth_successful": "La réauthentification a réussi",
+      "wrong_account": "Ces identifiants appartiennent à un autre compte Postes Canada."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "out_for_delivery": { "name": "En cours de livraison" },
+      "arriving_soon": { "name": "Arrive bientôt" },
+      "delivered": { "name": "Livré" },
+      "next_delivery": { "name": "Prochaine livraison" }
+    }
+  }
+}

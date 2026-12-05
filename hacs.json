@@ -1,0 +1,7 @@
+{
+  "name": "Canada Post MyMail",
+  "homeassistant": "2026.11.0",
+  "zip_release": true,
+  "filename": "cpc_mymail.zip",
+  "render_readme": true
+}

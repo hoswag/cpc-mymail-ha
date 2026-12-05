@@ -1,0 +1,10 @@
+{
+  "entity": {
+    "sensor": {
+      "out_for_delivery": { "default": "mdi:truck-delivery" },
+      "arriving_soon": { "default": "mdi:email-fast" },
+      "delivered": { "default": "mdi:mailbox" },
+      "next_delivery": { "default": "mdi:calendar-arrow-right" }
+    }
+  }
+}

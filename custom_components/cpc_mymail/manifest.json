@@ -1,0 +1,14 @@
+{
+  "domain": "cpc_mymail",
+  "name": "Canada Post MyMail",
+  "categories": ["productivity_information"],
+  "codeowners": ["@wooky"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/hoswag/cpc-mymail-ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/hoswag/cpc-mymail-ha/issues",
+  "requirements": [],
+  "version": "0.0.0"
+}

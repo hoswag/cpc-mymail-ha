@@ -1,0 +1,11 @@
+.vscode/
+
+# Generated MyMail API bindings (scripts/generate_client.sh)
+custom_components/cpc_mymail/cpc_api/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/

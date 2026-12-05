@@ -1,0 +1,47 @@
+{
+  "PageNumber": 1,
+  "Results": [
+    {
+      "Date": "2026-12-02",
+      "Mailpieces": [
+        {
+          "SOMIdentifier": "som-1",
+          "Mailer": {
+            "Name": { "En": "City of Example", "Fr": "Ville d'Exemple" },
+            "ReferenceID": "ref-1",
+            "OID": "mailer-1"
+          },
+          "ServiceType": 25,
+          "HasAd": false,
+          "OID": "piece-1"
+        }
+      ]
+    },
+    {
+      "Date": "2026-12-05",
+      "Mailpieces": [
+        {
+          "SOMIdentifier": "som-2",
+          "Mailer": {
+            "Name": { "En": "Example Bank", "Fr": "Banque Exemple" },
+            "OID": "mailer-2"
+          },
+          "ServiceType": 1,
+          "HasAd": true,
+          "OID": "piece-2"
+        },
+        { "ServiceType": 3, "OID": "piece-3" }
+      ]
+    },
+    {
+      "Date": "2026-12-08",
+      "Mailpieces": [
+        {
+          "Mailer": { "Name": { "En": "Hydro Example", "Fr": "Hydro Exemple" } },
+          "ServiceType": 25,
+          "HasAd": false
+        }
+      ]
+    }
+  ]
+}

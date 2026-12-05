@@ -1,0 +1,5 @@
+# openapi-python-client configuration. See scripts/generate_client.sh.
+package_name_override: cpc_api
+post_hooks:
+  - "ruff check . --fix-only --quiet --no-cache"
+  - "ruff format . --quiet --no-cache"

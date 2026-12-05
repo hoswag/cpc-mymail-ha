@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Sign in with the Canada Post account you registered for MyMail.",
+        "data": {
+          "username": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate integration",
+        "description": "Enter the password for {username}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication"
+    },
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful",
+      "wrong_account": "These credentials belong to a different Canada Post account."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "out_for_delivery": { "name": "Out for delivery" },
+      "arriving_soon": { "name": "Arriving soon" },
+      "delivered": { "name": "Delivered" },
+      "next_delivery": { "name": "Next delivery" }
+    }
+  }
+}

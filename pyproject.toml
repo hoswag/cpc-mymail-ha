@@ -1,0 +1,33 @@
+[project]
+name = "cpc-mymail-ha"
+version = "0.1.0"
+description = "Canada Post MyMail integration for Home Assistant"
+requires-python = ">=3.14.2"
+license = "AGPL-3.0-only"
+
+[dependency-groups]
+dev = [
+    "homeassistant==2026.12.0",
+    "openapi-python-client==0.30.0",
+    "pytest-homeassistant==2026.12.0",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+# Let Home Assistant install its httpx -> httpx2 alias before respx is imported.
+addopts = "-p no:respx"
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py314"
+extend-exclude = ["custom_components/cpc_mymail/cpc_api"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "ASYNC"]
+ignore = ["E501"]  # handled by the formatter
