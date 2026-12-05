@@ -4,7 +4,7 @@
       "user": {
         "description": "Sign in with the Canada Post account you registered for MyMail.",
         "data": {
-          "username": "[%key:common::config_flow::data::email%]",
+          "username": "[%key:common::config_flow::data::username%]",
           "password": "[%key:common::config_flow::data::password%]"
         }
       },

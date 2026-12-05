@@ -4,7 +4,7 @@
       "user": {
         "description": "Connectez-vous avec le compte Postes Canada que vous avez inscrit à MonCourrier.",
         "data": {
-          "username": "Courriel",
+          "username": "Nom d'utilisateur",
           "password": "Mot de passe"
         }
       },

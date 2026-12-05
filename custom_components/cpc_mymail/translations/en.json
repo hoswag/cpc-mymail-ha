@@ -4,7 +4,7 @@
       "user": {
         "description": "Sign in with the Canada Post account you registered for MyMail.",
         "data": {
-          "username": "Email",
+          "username": "Username",
           "password": "Password"
         }
       },

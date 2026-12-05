@@ -16,7 +16,7 @@ Download `cpc_mymail.zip` from the [latest release](https://github.com/hoswag/cp
 Copying the folder straight from the repository won't work: the API bindings are generated at release time and aren't committed.
 
 ## Setup
-Go to **Settings → Devices & services → Add integration → Canada Post MyMail** and sign in with your Canada Post account email and password.
+Go to **Settings → Devices & services → Add integration → Canada Post MyMail** and sign in with your Canada Post username and password.
 
 ## Entities
 
